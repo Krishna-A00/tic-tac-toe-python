@@ -1,0 +1,28 @@
+# Tic Tac Toe (Python)
+
+A two-player Tic Tac Toe game that runs in the terminal, written in Python.
+
+## Features
+- Two players (X and O) take turns on a 3x3 board
+- Input validation: rejects invalid numbers and already-filled squares
+- Detects wins (rows, columns, diagonals) and draws
+- Option to play again without restarting
+
+## How to run
+1. Install Python 3.8 or later.
+2. Download tic_tac_toe.py.
+3. Run: python tic_tac_toe.py
+
+## How to play
+Squares are numbered 1-9, left to right, top to bottom. Enter the number of the square you want to mark.
+
+## Concepts used
+Functions, lists, loops, conditionals, string formatting, input validation.
+
+## Possible future improvements
+- Play against the computer
+- Score tracking across rounds
+- A graphical version using Tkinter
+
+## Author
+Krishna Agarwal
